@@ -1,1 +1,1 @@
-**Get support from our (https://discord.gg/yjfSrccC4c)[discord server.]**
+Get support from our (https://discord.gg/yjfSrccC4c)[discord server.]
