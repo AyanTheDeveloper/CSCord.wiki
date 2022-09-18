@@ -1,6 +1,6 @@
 # Pinging
 ## You can make embeds with CSCord.
 1. Start by adding: `CSCord.webhooks cscord = new CSCord.webhooks()` _if you haven't already_
-2. `cscord.embed("webhook url here", "username here", "My first embed!", "My first description!", "My first footer!", 008000);` _Add your webhook url in "webhook url here", and the username of the webhook in "username here" or this will not work_
+2. `cscord.embed("webhook url here", "username here", "My first embed!", "My first description!", "My first footer!", "008000");` _Add your webhook url in "webhook url here", and the username of the webhook in "username here" or this will not work_
 3. Your done!
 > This feature is currently in testing, use at your own risk.
